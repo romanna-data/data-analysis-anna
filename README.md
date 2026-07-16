@@ -72,7 +72,7 @@ sales-analysis-python/
 
 1. Clone this repository:
 
-git clone https://github.com/your-username/sales-analysis-python.git
+git clone https://github.com/romanna-data/sales-analysis-python.git
 
 2. Install dependencies:
 
